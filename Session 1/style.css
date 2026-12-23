@@ -1,0 +1,23 @@
+#parent {
+  text-align: center;
+}
+
+#completeBtn {
+  border: 2px solid blue;
+  border-radius: 10px;
+  background-color: white;
+  color: orange;
+}
+
+#task {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+#taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
